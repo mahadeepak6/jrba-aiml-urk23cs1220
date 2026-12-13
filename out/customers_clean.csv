@@ -1,0 +1,601 @@
+customer_id,area,area_type,plan,monthly_fee,tenure_months,avg_speed_mbps,outages_last_3m,support_calls_last_3m,late_payments_last_6m,payment_mode,final_bill_raised,churned
+MFN1001,Melur,Rural,Plus,699,39,63.8,3,0,3,Cash,No,0
+MFN1002,Melur,Rural,Plus,699,14,80.1,0,0,0,UPI,No,0
+MFN1003,Vadipatti,Rural,Plus,699,53,63.3,4,1,0,Cash,No,0
+MFN1004,Melur,Rural,Plus,699,44,64.7,2,2,0,AutoPay,No,0
+MFN1005,Melur,Rural,Pro,899,55,128.0,3,4,1,UPI,Yes,1
+MFN1006,Usilampatti,Rural,Plus,699,1,76.9,3,4,1,Cash,Yes,1
+MFN1007,Melur,Rural,Basic,499,46,36.2,3,1,0,UPI,No,0
+MFN1008,Avaniyapuram,Urban,Pro,999,40,144.2,0,0,2,Cash,No,0
+MFN1009,Thiruparankundram,Urban,Basic,499,54,34.9,1,2,0,UPI,No,0
+MFN1010,Peraiyur,Rural,Basic,499,23,37.4,2,1,1,UPI,No,0
+MFN1011,Usilampatti,Rural,Basic,399,47,38.5,0,0,1,UPI,No,0
+MFN1012,Vadipatti,Rural,Basic,499,52,24.3,5,1,1,UPI,No,0
+MFN1013,Madurai City,Urban,Pro,999,30,141.9,0,2,2,UPI,Yes,1
+MFN1014,Madurai City,Urban,Plus,699,13,75.8,0,0,0,AutoPay,No,0
+MFN1015,Thiruparankundram,Urban,Plus,699,30,76.0,0,3,0,UPI,No,0
+MFN1016,Thiruparankundram,Urban,Basic,499,23,29.6,1,3,0,Cash,Yes,1
+MFN1017,Peraiyur,Rural,Basic,399,60,37.4,5,3,1,Cash,No,0
+MFN1018,Melur,Rural,Pro,999,57,135.7,1,0,0,UPI,No,0
+MFN1019,Madurai City,Urban,Pro,999,54,194.8,2,3,1,UPI,No,0
+MFN1020,Thiruparankundram,Urban,Basic,499,21,26.9,0,1,1,UPI,No,0
+MFN1021,Thiruparankundram,Urban,Basic,499,52,32.0,0,0,2,Cash,No,0
+MFN1022,Peraiyur,Rural,Pro,999,29,122.9,4,6,2,Cash,Yes,1
+MFN1023,Vadipatti,Rural,Basic,499,44,18.5,2,0,1,UPI,No,0
+MFN1024,Peraiyur,Rural,Basic,499,53,22.5,1,1,1,AutoPay,No,0
+MFN1025,Melur,Rural,Plus,599,32,68.0,1,2,1,Cash,No,0
+MFN1026,Usilampatti,Rural,Plus,699,50,56.6,1,0,0,Cash,No,0
+MFN1027,Avaniyapuram,Urban,Pro,999,13,172.4,1,2,1,Cash,No,0
+MFN1028,Vadipatti,Rural,Basic,399,14,37.7,2,0,1,UPI,No,0
+MFN1029,Usilampatti,Rural,Plus,699,43,71.3,1,1,1,AutoPay,Yes,1
+MFN1030,Usilampatti,Rural,Pro,999,8,,0,1,2,UPI,Yes,0
+MFN1031,Vadipatti,Rural,Plus,699,25,91.4,4,1,0,UPI,Yes,1
+MFN1032,Melur,Rural,Pro,999,30,153.3,5,1,0,AutoPay,No,0
+MFN1033,Vadipatti,Rural,Plus,599,18,67.8,4,3,1,Cash,No,0
+MFN1034,Vadipatti,Rural,Pro,999,41,120.0,3,2,1,Cash,No,0
+MFN1035,Thiruparankundram,Urban,Pro,999,6,134.3,0,3,0,AutoPay,No,0
+MFN1036,Thiruparankundram,Urban,Plus,699,14,94.0,0,0,1,Cash,No,0
+MFN1037,Madurai City,Urban,Plus,699,57,84.1,1,1,0,UPI,No,0
+MFN1038,Vadipatti,Rural,Plus,699,10,76.2,2,1,2,UPI,Yes,1
+MFN1039,Thiruparankundram,Urban,Plus,699,4,79.3,1,2,1,AutoPay,Yes,1
+MFN1040,Avaniyapuram,Urban,Plus,699,52,90.3,0,0,3,Cash,No,0
+MFN1041,Madurai City,Urban,Plus,699,58,82.2,4,2,1,UPI,Yes,1
+MFN1042,Madurai City,Urban,Plus,699,56,64.9,3,6,1,UPI,No,0
+MFN1043,Peraiyur,Rural,Pro,999,56,196.0,4,1,0,UPI,No,0
+MFN1044,Thiruparankundram,Urban,Pro,999,33,153.4,2,4,1,Cash,No,0
+MFN1045,Vadipatti,Rural,Plus,699,57,58.3,3,0,1,AutoPay,No,0
+MFN1046,Avaniyapuram,Urban,Basic,499,43,33.9,6,4,0,UPI,Yes,1
+MFN1047,Avaniyapuram,Urban,Pro,999,16,,0,2,0,Cash,No,0
+MFN1048,Peraiyur,Rural,Basic,399,52,19.8,9,2,2,Cash,Yes,1
+MFN1049,Avaniyapuram,Urban,Pro,999,34,168.6,2,4,1,Cash,Yes,1
+MFN1050,Thiruparankundram,Urban,Plus,699,45,69.4,0,3,0,UPI,No,0
+MFN1051,Avaniyapuram,Urban,Basic,499,60,39.2,0,0,0,AutoPay,No,0
+MFN1052,Madurai City,Urban,Plus,699,15,88.8,0,1,2,AutoPay,No,0
+MFN1053,Usilampatti,Rural,Basic,499,4,18.2,3,0,0,Cash,No,0
+MFN1054,Madurai City,Urban,Plus,699,3,76.3,0,1,2,UPI,No,0
+MFN1055,Usilampatti,Rural,Plus,699,35,86.1,1,1,1,UPI,No,0
+MFN1056,Thiruparankundram,Urban,Plus,699,14,85.9,2,1,0,Cash,No,0
+MFN1057,Madurai City,Urban,Pro,999,23,180.5,3,4,1,AutoPay,No,1
+MFN1058,Peraiyur,Rural,Plus,699,15,68.4,1,2,0,Cash,No,0
+MFN1059,Madurai City,Urban,Plus,699,5,76.8,0,1,1,Cash,Yes,1
+MFN1060,Peraiyur,Rural,Plus,699,22,,0,0,0,UPI,No,0
+MFN1061,Thiruparankundram,Urban,Basic,499,9,30.4,0,2,0,AutoPay,No,0
+MFN1062,Peraiyur,Rural,Plus,699,59,53.4,3,1,1,AutoPay,No,0
+MFN1063,Madurai City,Urban,Plus,699,39,69.8,1,3,3,Cash,No,0
+MFN1064,Usilampatti,Rural,Pro,899,27,164.4,2,1,1,Cash,Yes,1
+MFN1065,Usilampatti,Rural,Plus,599,33,81.6,3,1,0,Cash,No,0
+MFN1066,Peraiyur,Rural,Basic,499,37,35.9,1,0,1,AutoPay,No,0
+MFN1067,Madurai City,Urban,Plus,599,28,95.1,1,2,0,UPI,No,0
+MFN1068,Melur,Rural,Pro,999,27,164.1,4,0,1,AutoPay,No,0
+MFN1069,Vadipatti,Rural,Basic,499,23,,3,0,1,UPI,No,0
+MFN1070,Vadipatti,Rural,Basic,499,23,24.7,1,1,1,UPI,No,0
+MFN1071,Usilampatti,Rural,Plus,699,9,91.6,4,0,0,Cash,No,0
+MFN1072,Thiruparankundram,Urban,Basic,399,13,31.5,2,5,1,Cash,Yes,1
+MFN1073,Madurai City,Urban,Basic,499,53,34.6,1,2,3,UPI,Yes,1
+MFN1074,Peraiyur,Rural,Basic,499,28,19.0,0,0,1,AutoPay,No,0
+MFN1075,Thiruparankundram,Urban,Plus,699,51,68.0,2,1,1,Cash,No,0
+MFN1076,Thiruparankundram,Urban,Plus,699,46,74.1,1,0,0,AutoPay,No,0
+MFN1077,Vadipatti,Rural,Plus,699,6,96.4,2,0,1,Cash,No,0
+MFN1078,Usilampatti,Rural,Basic,399,4,24.1,2,2,1,Cash,Yes,1
+MFN1079,Avaniyapuram,Urban,Basic,499,57,,0,1,0,Cash,No,0
+MFN1080,Madurai City,Urban,Pro,999,30,157.1,0,1,1,AutoPay,No,0
+MFN1081,Avaniyapuram,Urban,Plus,699,31,80.5,2,1,0,AutoPay,No,0
+MFN1082,Vadipatti,Rural,Basic,499,38,26.7,3,0,2,AutoPay,No,0
+MFN1083,Avaniyapuram,Urban,Plus,699,16,72.8,0,1,1,UPI,No,0
+MFN1084,Madurai City,Urban,Pro,999,52,188.9,2,0,1,AutoPay,No,0
+MFN1085,Melur,Rural,Pro,999,40,183.0,4,3,2,AutoPay,No,0
+MFN1086,Usilampatti,Rural,Plus,699,36,45.8,1,0,0,Cash,No,0
+MFN1087,Peraiyur,Rural,Basic,499,15,23.5,1,0,1,UPI,No,0
+MFN1088,Madurai City,Urban,Pro,999,4,191.5,0,0,1,AutoPay,No,0
+MFN1089,Thiruparankundram,Urban,Pro,999,21,175.4,0,0,0,Cash,No,0
+MFN1090,Avaniyapuram,Urban,Basic,499,53,37.4,1,1,0,AutoPay,No,0
+MFN1091,Avaniyapuram,Urban,Pro,999,35,182.7,1,1,0,UPI,No,0
+MFN1092,Melur,Rural,Basic,499,52,31.7,1,0,1,UPI,No,0
+MFN1093,Thiruparankundram,Urban,Plus,699,58,92.5,1,2,0,UPI,No,0
+MFN1094,Vadipatti,Rural,Basic,399,10,19.9,7,2,0,AutoPay,No,0
+MFN1095,Peraiyur,Rural,Basic,499,34,,1,0,0,AutoPay,No,0
+MFN1096,Usilampatti,Rural,Plus,699,10,95.8,2,1,1,Cash,Yes,1
+MFN1097,Madurai City,Urban,Pro,999,28,184.4,1,1,0,UPI,No,0
+MFN1098,Thiruparankundram,Urban,Pro,999,28,125.0,1,1,0,AutoPay,No,0
+MFN1099,Peraiyur,Rural,Basic,499,14,19.5,1,0,2,Cash,Yes,1
+MFN1100,Thiruparankundram,Urban,Pro,999,25,136.3,1,1,1,UPI,No,0
+MFN1101,Thiruparankundram,Urban,Plus,699,14,95.3,0,0,0,UPI,No,0
+MFN1102,Avaniyapuram,Urban,Basic,499,4,35.7,0,0,1,Cash,Yes,1
+MFN1103,Melur,Rural,Plus,599,5,84.9,2,1,1,UPI,Yes,1
+MFN1104,Avaniyapuram,Urban,Pro,899,53,168.5,0,1,1,UPI,No,0
+MFN1105,Avaniyapuram,Urban,Basic,499,44,31.1,1,1,0,Cash,No,0
+MFN1106,Usilampatti,Rural,Pro,999,45,128.6,4,2,1,UPI,No,0
+MFN1107,Madurai City,Urban,Pro,999,60,138.9,0,0,0,UPI,No,0
+MFN1108,Peraiyur,Rural,Plus,699,51,78.2,0,0,1,Cash,No,0
+MFN1109,Avaniyapuram,Urban,Pro,999,42,142.4,0,1,0,Cash,No,0
+MFN1110,Melur,Rural,Plus,699,20,56.3,2,2,1,UPI,Yes,1
+MFN1111,Avaniyapuram,Urban,Pro,999,27,138.1,2,1,0,UPI,No,0
+MFN1112,Avaniyapuram,Urban,Pro,999,19,122.5,1,1,0,AutoPay,No,0
+MFN1113,Peraiyur,Rural,Pro,999,36,134.6,1,3,0,UPI,No,0
+MFN1114,Madurai City,Urban,Plus,699,3,61.7,1,0,0,UPI,No,0
+MFN1115,Madurai City,Urban,Plus,699,24,76.3,4,4,0,AutoPay,No,0
+MFN1116,Avaniyapuram,Urban,Pro,999,27,133.5,1,2,0,AutoPay,Yes,1
+MFN1117,Usilampatti,Rural,Plus,699,56,56.3,1,0,2,UPI,No,0
+MFN1118,Usilampatti,Rural,Plus,699,1,83.5,1,1,0,AutoPay,No,0
+MFN1119,Avaniyapuram,Urban,Pro,999,16,131.0,2,2,0,UPI,No,0
+MFN1120,Thiruparankundram,Urban,Plus,699,42,69.2,2,2,0,UPI,No,0
+MFN1121,Melur,Rural,Basic,499,23,33.6,1,0,1,Cash,No,0
+MFN1122,Peraiyur,Rural,Basic,499,38,35.0,1,1,1,Cash,Yes,1
+MFN1123,Avaniyapuram,Urban,Plus,699,49,69.9,1,0,3,UPI,No,0
+MFN1124,Madurai City,Urban,Pro,999,6,120.9,0,3,0,Cash,Yes,1
+MFN1125,Avaniyapuram,Urban,Basic,399,37,36.4,1,4,1,AutoPay,No,0
+MFN1126,Avaniyapuram,Urban,Plus,699,8,74.6,1,0,0,UPI,No,0
+MFN1127,Peraiyur,Rural,Basic,399,54,24.8,3,0,1,Cash,No,0
+MFN1128,Usilampatti,Rural,Plus,699,23,61.2,2,2,0,UPI,No,0
+MFN1129,Usilampatti,Rural,Pro,999,9,105.5,4,1,0,AutoPay,No,0
+MFN1130,Melur,Rural,Plus,699,8,61.0,0,1,1,Cash,No,0
+MFN1131,Avaniyapuram,Urban,Basic,499,43,27.3,1,3,0,UPI,No,0
+MFN1132,Avaniyapuram,Urban,Basic,499,27,33.7,0,0,3,AutoPay,No,0
+MFN1133,Thiruparankundram,Urban,Plus,699,48,70.0,1,1,0,UPI,No,0
+MFN1134,Madurai City,Urban,Basic,499,55,26.4,1,0,2,Cash,No,0
+MFN1135,Thiruparankundram,Urban,Plus,699,12,85.6,0,2,0,UPI,No,0
+MFN1136,Avaniyapuram,Urban,Pro,999,33,128.9,2,1,1,Cash,No,0
+MFN1137,Melur,Rural,Plus,699,51,59.2,3,0,0,UPI,No,0
+MFN1139,Thiruparankundram,Urban,Plus,699,9,83.0,2,2,1,UPI,Yes,0
+MFN1140,Avaniyapuram,Urban,Plus,699,15,75.5,3,1,1,UPI,No,0
+MFN1141,Madurai City,Urban,Plus,699,18,90.8,2,1,0,AutoPay,No,0
+MFN1142,Thiruparankundram,Urban,Plus,699,53,64.2,1,1,2,AutoPay,No,0
+MFN1143,Thiruparankundram,Urban,Plus,599,22,68.1,0,1,2,AutoPay,No,0
+MFN1144,Madurai City,Urban,Plus,699,9,,0,0,0,UPI,No,0
+MFN1145,Avaniyapuram,Urban,Plus,699,18,94.7,1,1,0,UPI,No,0
+MFN1146,Thiruparankundram,Urban,Basic,499,56,33.6,3,1,3,Cash,No,0
+MFN1147,Thiruparankundram,Urban,Plus,699,25,71.4,2,1,0,UPI,No,0
+MFN1148,Thiruparankundram,Urban,Basic,399,11,37.9,0,0,2,UPI,Yes,1
+MFN1149,Melur,Rural,Pro,899,15,110.0,0,0,0,AutoPay,No,0
+MFN1150,Avaniyapuram,Urban,Plus,699,56,84.1,0,2,1,UPI,No,0
+MFN1151,Melur,Rural,Basic,499,16,20.2,3,2,1,AutoPay,No,1
+MFN1152,Thiruparankundram,Urban,Pro,999,23,187.1,0,2,2,UPI,No,0
+MFN1153,Madurai City,Urban,Plus,699,19,72.7,1,2,0,AutoPay,No,0
+MFN1154,Usilampatti,Rural,Plus,699,13,59.9,3,3,1,AutoPay,Yes,1
+MFN1155,Vadipatti,Rural,Plus,599,26,95.4,0,0,2,AutoPay,No,0
+MFN1157,Madurai City,Urban,Plus,699,47,94.3,2,0,2,UPI,No,0
+MFN1158,Peraiyur,Rural,Basic,499,38,26.0,3,1,1,AutoPay,No,0
+MFN1159,Usilampatti,Rural,Basic,499,51,30.9,4,1,0,Cash,No,0
+MFN1160,Avaniyapuram,Urban,Pro,999,13,170.7,1,2,1,UPI,No,0
+MFN1161,Thiruparankundram,Urban,Plus,699,25,83.5,0,2,2,UPI,No,0
+MFN1162,Melur,Rural,Plus,699,7,78.8,2,0,0,Cash,No,0
+MFN1163,Madurai City,Urban,Basic,499,41,27.6,2,3,0,UPI,Yes,1
+MFN1164,Melur,Rural,Plus,699,37,59.6,2,1,1,AutoPay,No,0
+MFN1165,Madurai City,Urban,Plus,699,47,64.7,1,1,0,UPI,Yes,1
+MFN1166,Thiruparankundram,Urban,Plus,699,11,75.3,1,3,0,UPI,Yes,1
+MFN1167,Thiruparankundram,Urban,Plus,699,42,83.6,0,3,1,AutoPay,No,0
+MFN1168,Usilampatti,Rural,Basic,499,26,38.8,2,0,0,UPI,No,0
+MFN1169,Avaniyapuram,Urban,Plus,699,37,79.8,3,3,0,Cash,Yes,1
+MFN1170,Thiruparankundram,Urban,Basic,499,16,25.2,0,3,0,Cash,Yes,1
+MFN1171,Peraiyur,Rural,Basic,499,30,37.4,3,1,0,Cash,Yes,1
+MFN1172,Peraiyur,Rural,Plus,699,34,61.0,2,0,0,UPI,No,0
+MFN1173,Avaniyapuram,Urban,Plus,699,24,68.7,1,3,0,Cash,Yes,1
+MFN1174,Melur,Rural,Pro,899,11,95.4,0,0,1,Cash,Yes,1
+MFN1175,Avaniyapuram,Urban,Basic,499,31,29.3,0,1,2,UPI,No,0
+MFN1176,Melur,Rural,Pro,999,28,154.7,1,1,0,UPI,No,0
+MFN1177,Usilampatti,Rural,Plus,699,37,77.7,4,1,0,Cash,Yes,1
+MFN1178,Vadipatti,Rural,Basic,499,16,28.9,3,0,2,UPI,No,0
+MFN1179,Thiruparankundram,Urban,Pro,999,60,141.7,0,1,2,Cash,No,0
+MFN1180,Vadipatti,Rural,Basic,399,60,28.9,1,1,0,Cash,Yes,1
+MFN1181,Usilampatti,Rural,Pro,999,49,90.1,0,0,1,AutoPay,No,0
+MFN1182,Thiruparankundram,Urban,Basic,499,21,26.4,0,1,1,UPI,Yes,1
+MFN1183,Madurai City,Urban,Pro,999,27,146.9,1,3,3,UPI,Yes,1
+MFN1184,Vadipatti,Rural,Plus,699,14,89.4,1,2,0,UPI,No,0
+MFN1185,Usilampatti,Rural,Plus,699,38,92.7,2,4,0,AutoPay,Yes,1
+MFN1186,Melur,Rural,Plus,699,27,47.5,3,2,1,UPI,Yes,1
+MFN1187,Madurai City,Urban,Basic,499,54,25.6,0,1,1,UPI,No,0
+MFN1188,Usilampatti,Rural,Plus,699,50,84.5,3,0,0,AutoPay,No,0
+MFN1189,Madurai City,Urban,Plus,699,16,89.1,1,2,3,UPI,Yes,1
+MFN1190,Peraiyur,Rural,Basic,499,37,37.9,0,1,0,Cash,No,0
+MFN1191,Madurai City,Urban,Basic,499,2,29.9,1,1,0,UPI,No,0
+MFN1192,Usilampatti,Rural,Plus,699,12,76.3,4,1,0,AutoPay,No,0
+MFN1193,Usilampatti,Rural,Basic,499,42,39.2,2,1,0,UPI,No,0
+MFN1194,Thiruparankundram,Urban,Basic,499,40,31.1,2,2,2,AutoPay,No,0
+MFN1195,Melur,Rural,Plus,699,13,90.3,1,2,0,Cash,No,0
+MFN1196,Usilampatti,Rural,Basic,499,26,25.4,4,0,1,Cash,Yes,1
+MFN1198,Melur,Rural,Basic,499,40,27.7,1,0,1,UPI,No,0
+MFN1199,Avaniyapuram,Urban,Plus,699,56,79.2,1,1,0,Cash,No,0
+MFN1200,Peraiyur,Rural,Basic,499,5,26.5,0,0,1,UPI,No,0
+MFN1201,Vadipatti,Rural,Basic,499,26,20.7,5,2,3,AutoPay,No,0
+MFN1202,Thiruparankundram,Urban,Plus,699,54,77.0,0,1,0,AutoPay,No,0
+MFN1203,Madurai City,Urban,Basic,499,23,27.0,3,2,0,UPI,No,0
+MFN1204,Usilampatti,Rural,Basic,399,21,38.4,2,0,0,UPI,No,0
+MFN1205,Madurai City,Urban,Plus,699,26,65.9,2,1,1,UPI,No,0
+MFN1206,Vadipatti,Rural,Pro,999,34,125.5,3,1,3,AutoPay,No,0
+MFN1207,Madurai City,Urban,Plus,699,18,80.3,0,2,2,Cash,Yes,1
+MFN1208,Madurai City,Urban,Basic,499,19,,1,2,1,Cash,Yes,1
+MFN1209,Melur,Rural,Pro,999,55,164.8,1,2,0,AutoPay,No,0
+MFN1210,Avaniyapuram,Urban,Basic,499,7,26.9,1,1,1,UPI,No,0
+MFN1211,Peraiyur,Rural,Plus,699,14,54.3,0,0,3,AutoPay,No,0
+MFN1212,Melur,Rural,Pro,999,48,157.7,2,0,2,UPI,No,0
+MFN1213,Melur,Rural,Plus,699,9,73.0,1,1,1,AutoPay,No,0
+MFN1214,Avaniyapuram,Urban,Basic,499,42,35.5,0,1,2,AutoPay,No,0
+MFN1215,Vadipatti,Rural,Plus,699,49,47.3,1,0,0,Cash,No,0
+MFN1216,Melur,Rural,Basic,499,8,27.9,5,1,1,UPI,Yes,1
+MFN1217,Thiruparankundram,Urban,Pro,899,36,,0,2,0,Cash,No,0
+MFN1218,Madurai City,Urban,Pro,999,51,176.8,1,0,0,Cash,No,0
+MFN1219,Avaniyapuram,Urban,Pro,999,33,157.8,0,0,0,UPI,No,0
+MFN1220,Thiruparankundram,Urban,Plus,699,18,97.0,0,0,1,UPI,No,0
+MFN1221,Usilampatti,Rural,Basic,499,56,35.7,2,1,0,UPI,No,0
+MFN1222,Usilampatti,Rural,Plus,699,5,,3,1,0,Cash,No,0
+MFN1223,Madurai City,Urban,Pro,999,15,145.1,3,1,1,UPI,No,0
+MFN1224,Madurai City,Urban,Basic,499,20,,1,0,0,UPI,No,0
+MFN1225,Peraiyur,Rural,Plus,699,2,64.0,1,1,2,Cash,Yes,1
+MFN1226,Thiruparankundram,Urban,Pro,999,5,192.3,2,1,1,UPI,No,0
+MFN1227,Melur,Rural,Basic,499,37,25.4,0,2,0,UPI,No,0
+MFN1228,Madurai City,Urban,Pro,999,38,170.2,0,1,1,UPI,No,0
+MFN1230,Vadipatti,Rural,Plus,699,51,53.8,4,1,0,UPI,No,0
+MFN1231,Vadipatti,Rural,Plus,699,12,,2,0,1,AutoPay,No,0
+MFN1232,Melur,Rural,Plus,699,8,64.1,4,3,1,AutoPay,Yes,1
+MFN1233,Melur,Rural,Plus,699,58,78.2,2,0,0,Cash,No,0
+MFN1234,Thiruparankundram,Urban,Pro,999,19,153.3,1,2,0,Cash,Yes,1
+MFN1235,Madurai City,Urban,Pro,899,32,169.6,1,0,0,Cash,Yes,1
+MFN1236,Madurai City,Urban,Pro,999,60,189.1,1,2,0,Cash,No,0
+MFN1237,Madurai City,Urban,Basic,499,48,26.4,1,0,0,Cash,No,0
+MFN1238,Thiruparankundram,Urban,Plus,699,29,87.1,1,2,1,Cash,No,0
+MFN1239,Madurai City,Urban,Plus,599,28,79.9,2,1,2,UPI,No,0
+MFN1240,Thiruparankundram,Urban,Basic,499,49,27.6,1,2,0,UPI,No,0
+MFN1241,Madurai City,Urban,Pro,999,3,175.7,2,0,1,AutoPay,No,0
+MFN1242,Madurai City,Urban,Plus,599,3,87.2,1,2,0,UPI,No,0
+MFN1243,Thiruparankundram,Urban,Basic,499,13,25.2,2,0,2,Cash,Yes,1
+MFN1244,Vadipatti,Rural,Basic,499,43,31.4,3,1,0,Cash,Yes,1
+MFN1245,Usilampatti,Rural,Basic,499,8,36.1,0,1,1,AutoPay,No,0
+MFN1246,Avaniyapuram,Urban,Plus,699,41,79.8,0,1,0,UPI,No,0
+MFN1247,Avaniyapuram,Urban,Pro,999,27,163.2,0,2,0,Cash,No,0
+MFN1248,Madurai City,Urban,Basic,499,60,37.3,1,1,2,Cash,No,0
+MFN1249,Madurai City,Urban,Plus,699,59,76.7,0,2,1,UPI,No,0
+MFN1250,Usilampatti,Rural,Plus,699,48,90.8,2,3,2,AutoPay,No,0
+MFN1251,Peraiyur,Rural,Basic,499,4,36.0,2,0,0,AutoPay,No,0
+MFN1252,Vadipatti,Rural,Pro,999,53,159.7,2,0,1,Cash,No,0
+MFN1253,Usilampatti,Rural,Plus,699,26,71.3,1,0,1,UPI,No,0
+MFN1254,Avaniyapuram,Urban,Pro,999,13,167.9,0,2,1,AutoPay,Yes,1
+MFN1255,Vadipatti,Rural,Basic,499,52,,1,0,1,UPI,No,0
+MFN1256,Peraiyur,Rural,Plus,699,33,84.3,0,1,0,Cash,Yes,1
+MFN1257,Vadipatti,Rural,Basic,499,44,36.9,1,1,1,AutoPay,No,0
+MFN1258,Avaniyapuram,Urban,Pro,999,34,184.9,1,0,1,Cash,No,0
+MFN1259,Avaniyapuram,Urban,Plus,599,31,84.2,0,2,0,Cash,No,0
+MFN1260,Madurai City,Urban,Plus,699,53,80.5,3,1,4,Cash,No,0
+MFN1261,Thiruparankundram,Urban,Basic,499,60,38.4,1,0,1,Cash,No,0
+MFN1262,Madurai City,Urban,Basic,499,48,28.5,1,1,1,UPI,Yes,1
+MFN1263,Usilampatti,Rural,Basic,499,25,37.2,2,1,0,UPI,Yes,1
+MFN1264,Melur,Rural,Plus,699,48,67.7,2,0,2,Cash,No,0
+MFN1265,Melur,Rural,Plus,699,12,58.7,3,2,1,AutoPay,No,0
+MFN1266,Peraiyur,Rural,Basic,499,47,32.1,2,0,0,AutoPay,No,0
+MFN1267,Vadipatti,Rural,Plus,699,22,81.0,0,1,0,AutoPay,No,0
+MFN1268,Thiruparankundram,Urban,Plus,699,60,,0,4,0,UPI,No,0
+MFN1269,Madurai City,Urban,Plus,699,33,92.4,1,3,0,UPI,No,0
+MFN1270,Peraiyur,Rural,Basic,499,5,,2,1,1,AutoPay,No,0
+MFN1271,Peraiyur,Rural,Basic,499,13,,2,0,2,Cash,No,0
+MFN1272,Thiruparankundram,Urban,Pro,999,41,190.2,0,2,0,UPI,No,0
+MFN1273,Madurai City,Urban,Pro,999,7,167.0,2,2,0,AutoPay,No,0
+MFN1274,Usilampatti,Rural,Pro,999,50,176.4,1,1,2,Cash,No,0
+MFN1275,Avaniyapuram,Urban,Plus,699,54,84.2,1,0,1,AutoPay,No,0
+MFN1276,Melur,Rural,Plus,699,4,53.6,1,1,1,UPI,Yes,1
+MFN1277,Madurai City,Urban,Plus,699,35,84.1,1,2,1,Cash,No,0
+MFN1278,Avaniyapuram,Urban,Plus,699,24,83.9,2,4,3,Cash,Yes,1
+MFN1279,Avaniyapuram,Urban,Basic,399,20,26.5,0,0,0,Cash,Yes,1
+MFN1280,Avaniyapuram,Urban,Basic,499,10,24.5,2,4,2,AutoPay,Yes,1
+MFN1281,Madurai City,Urban,Plus,699,39,80.9,3,3,0,AutoPay,No,0
+MFN1282,Thiruparankundram,Urban,Pro,999,31,143.4,0,0,0,Cash,No,0
+MFN1283,Vadipatti,Rural,Plus,699,32,58.6,5,4,1,Cash,No,0
+MFN1284,Usilampatti,Rural,Pro,999,48,152.5,3,2,0,AutoPay,No,0
+MFN1285,Vadipatti,Rural,Basic,499,30,25.7,5,2,0,UPI,Yes,1
+MFN1286,Melur,Rural,Plus,699,7,93.3,4,2,2,Cash,Yes,1
+MFN1287,Usilampatti,Rural,Basic,499,28,29.2,2,0,1,UPI,No,0
+MFN1288,Thiruparankundram,Urban,Pro,999,8,156.6,2,1,1,UPI,Yes,1
+MFN1289,Peraiyur,Rural,Plus,699,36,,1,1,1,UPI,No,0
+MFN1291,Avaniyapuram,Urban,Basic,499,39,31.4,0,1,1,Cash,Yes,1
+MFN1292,Peraiyur,Rural,Plus,699,54,54.3,2,0,0,Cash,No,0
+MFN1293,Avaniyapuram,Urban,Basic,499,37,,2,1,0,UPI,No,0
+MFN1294,Avaniyapuram,Urban,Pro,999,50,189.8,2,1,2,Cash,No,0
+MFN1295,Avaniyapuram,Urban,Pro,999,50,181.5,0,2,1,Cash,No,0
+MFN1296,Vadipatti,Rural,Plus,699,12,46.1,5,1,0,Cash,No,0
+MFN1297,Madurai City,Urban,Pro,999,7,142.5,1,0,0,AutoPay,No,0
+MFN1298,Melur,Rural,Pro,999,60,188.2,7,2,0,UPI,No,0
+MFN1301,Peraiyur,Rural,Basic,499,27,32.5,4,2,1,UPI,No,0
+MFN1302,Usilampatti,Rural,Plus,699,56,97.3,0,0,0,AutoPay,No,0
+MFN1303,Avaniyapuram,Urban,Plus,699,54,91.0,0,2,0,UPI,Yes,0
+MFN1304,Madurai City,Urban,Basic,499,12,30.6,0,0,2,AutoPay,Yes,1
+MFN1305,Peraiyur,Rural,Pro,999,45,162.2,4,0,0,UPI,No,0
+MFN1306,Melur,Rural,Pro,999,29,138.5,5,0,2,UPI,No,0
+MFN1307,Peraiyur,Rural,Pro,899,14,144.5,1,0,2,AutoPay,Yes,1
+MFN1308,Vadipatti,Rural,Basic,499,25,19.9,0,1,0,UPI,No,0
+MFN1309,Avaniyapuram,Urban,Plus,599,40,71.9,2,1,3,AutoPay,No,0
+MFN1310,Peraiyur,Rural,Plus,699,20,69.4,0,1,0,UPI,No,0
+MFN1311,Peraiyur,Rural,Plus,699,16,66.4,2,0,2,Cash,Yes,1
+MFN1312,Madurai City,Urban,Basic,499,15,35.2,1,4,1,AutoPay,No,0
+MFN1313,Avaniyapuram,Urban,Pro,999,41,133.5,1,3,0,AutoPay,Yes,1
+MFN1314,Usilampatti,Rural,Plus,699,47,47.3,3,1,1,Cash,Yes,1
+MFN1315,Peraiyur,Rural,Basic,499,31,20.1,1,1,1,UPI,No,0
+MFN1316,Avaniyapuram,Urban,Basic,499,49,35.8,2,1,0,UPI,No,0
+MFN1317,Avaniyapuram,Urban,Plus,699,56,83.6,2,2,1,Cash,No,0
+MFN1318,Peraiyur,Rural,Plus,599,55,55.6,1,0,1,AutoPay,No,0
+MFN1320,Madurai City,Urban,Basic,499,39,32.9,1,1,1,AutoPay,No,0
+MFN1321,Peraiyur,Rural,Basic,499,57,30.7,2,1,0,UPI,No,0
+MFN1322,Usilampatti,Rural,Pro,999,54,,6,4,1,UPI,No,0
+MFN1323,Peraiyur,Rural,Plus,699,27,63.4,3,2,0,Cash,No,0
+MFN1324,Madurai City,Urban,Pro,899,19,171.1,1,3,0,Cash,Yes,1
+MFN1325,Usilampatti,Rural,Plus,699,48,87.6,1,0,2,Cash,No,0
+MFN1326,Thiruparankundram,Urban,Basic,499,27,34.3,1,1,0,UPI,No,0
+MFN1327,Usilampatti,Rural,Basic,499,23,37.4,2,1,1,UPI,No,0
+MFN1328,Melur,Rural,Basic,499,21,26.0,5,3,1,AutoPay,No,0
+MFN1329,Madurai City,Urban,Pro,999,57,,1,2,0,UPI,No,0
+MFN1330,Thiruparankundram,Urban,Plus,699,54,91.8,3,3,1,UPI,No,0
+MFN1331,Thiruparankundram,Urban,Plus,699,26,76.4,4,2,1,UPI,No,0
+MFN1332,Thiruparankundram,Urban,Pro,999,28,149.4,0,0,0,UPI,No,0
+MFN1333,Avaniyapuram,Urban,Basic,399,2,34.7,0,2,2,UPI,Yes,1
+MFN1334,Madurai City,Urban,Basic,499,52,29.3,2,3,2,UPI,No,0
+MFN1335,Melur,Rural,Basic,499,42,24.8,3,0,0,UPI,No,0
+MFN1336,Thiruparankundram,Urban,Plus,699,20,61.9,0,0,0,AutoPay,No,0
+MFN1337,Avaniyapuram,Urban,Plus,699,32,69.4,0,0,0,Cash,No,0
+MFN1338,Thiruparankundram,Urban,Plus,699,24,89.7,1,2,1,UPI,No,0
+MFN1339,Avaniyapuram,Urban,Plus,699,53,70.8,0,0,0,AutoPay,Yes,1
+MFN1340,Avaniyapuram,Urban,Basic,499,55,37.3,0,0,3,UPI,No,0
+MFN1341,Thiruparankundram,Urban,Plus,699,56,69.1,0,0,1,Cash,No,0
+MFN1342,Thiruparankundram,Urban,Pro,999,37,172.3,0,0,1,Cash,No,0
+MFN1343,Madurai City,Urban,Plus,699,56,96.3,1,2,0,Cash,No,0
+MFN1344,Avaniyapuram,Urban,Pro,999,21,161.4,0,3,2,AutoPay,No,0
+MFN1345,Madurai City,Urban,Plus,699,40,75.7,1,4,2,Cash,Yes,1
+MFN1346,Peraiyur,Rural,Basic,499,59,23.6,5,2,1,Cash,No,0
+MFN1347,Madurai City,Urban,Plus,699,28,94.9,0,1,2,AutoPay,No,0
+MFN1348,Avaniyapuram,Urban,Plus,699,23,92.8,2,3,1,Cash,No,0
+MFN1349,Melur,Rural,Plus,699,30,83.5,2,4,1,AutoPay,No,0
+MFN1350,Peraiyur,Rural,Basic,499,47,26.0,1,0,1,UPI,No,0
+MFN1351,Avaniyapuram,Urban,Plus,699,35,91.6,2,4,1,Cash,Yes,1
+MFN1352,Madurai City,Urban,Basic,499,54,34.1,0,2,0,AutoPay,No,0
+MFN1353,Madurai City,Urban,Plus,699,60,91.7,0,1,1,AutoPay,No,0
+MFN1354,Melur,Rural,Plus,699,21,60.5,3,2,2,AutoPay,No,0
+MFN1355,Thiruparankundram,Urban,Pro,999,43,140.2,2,3,1,AutoPay,No,0
+MFN1356,Avaniyapuram,Urban,Plus,699,23,,3,0,3,UPI,Yes,1
+MFN1357,Thiruparankundram,Urban,Pro,999,40,143.1,0,3,0,Cash,No,0
+MFN1358,Peraiyur,Rural,Basic,499,25,18.1,3,0,4,UPI,Yes,1
+MFN1359,Madurai City,Urban,Pro,999,42,187.9,0,2,2,UPI,Yes,1
+MFN1360,Madurai City,Urban,Basic,499,8,24.1,0,0,0,AutoPay,No,0
+MFN1361,Usilampatti,Rural,Plus,599,58,80.4,3,4,3,AutoPay,No,0
+MFN1362,Madurai City,Urban,Plus,699,7,95.3,1,1,2,UPI,Yes,1
+MFN1363,Usilampatti,Rural,Basic,499,15,39.2,2,2,0,UPI,Yes,1
+MFN1364,Thiruparankundram,Urban,Basic,499,37,32.9,1,1,1,AutoPay,No,0
+MFN1365,Thiruparankundram,Urban,Plus,699,18,70.7,1,1,2,Cash,Yes,1
+MFN1366,Avaniyapuram,Urban,Pro,999,15,153.3,1,2,1,AutoPay,No,0
+MFN1367,Thiruparankundram,Urban,Basic,499,58,25.4,0,2,1,AutoPay,No,0
+MFN1368,Madurai City,Urban,Pro,999,8,138.0,1,2,3,AutoPay,Yes,1
+MFN1369,Avaniyapuram,Urban,Plus,699,50,,1,3,0,AutoPay,No,0
+MFN1370,Thiruparankundram,Urban,Basic,399,41,26.0,2,0,2,Cash,No,0
+MFN1371,Vadipatti,Rural,Pro,999,24,156.8,0,0,0,Cash,Yes,1
+MFN1372,Avaniyapuram,Urban,Plus,699,45,87.1,0,0,2,AutoPay,No,0
+MFN1373,Thiruparankundram,Urban,Basic,499,29,26.9,2,2,2,UPI,Yes,1
+MFN1374,Melur,Rural,Plus,699,30,93.7,0,0,0,UPI,No,0
+MFN1375,Madurai City,Urban,Basic,499,33,36.8,1,1,2,UPI,No,0
+MFN1376,Melur,Rural,Pro,999,26,164.9,3,3,0,AutoPay,No,0
+MFN1377,Peraiyur,Rural,Basic,499,55,33.5,2,2,0,UPI,Yes,1
+MFN1378,Thiruparankundram,Urban,Basic,499,33,35.7,0,2,0,Cash,Yes,1
+MFN1379,Avaniyapuram,Urban,Pro,999,1,151.4,2,1,0,AutoPay,Yes,1
+MFN1380,Madurai City,Urban,Plus,699,56,78.4,3,1,3,Cash,No,0
+MFN1381,Peraiyur,Rural,Pro,899,17,98.5,2,0,1,Cash,No,0
+MFN1382,Vadipatti,Rural,Pro,999,18,101.2,2,0,0,UPI,No,0
+MFN1383,Thiruparankundram,Urban,Plus,699,46,,1,1,0,Cash,No,0
+MFN1384,Avaniyapuram,Urban,Plus,699,38,83.1,0,1,2,AutoPay,No,0
+MFN1385,Avaniyapuram,Urban,Basic,499,15,37.2,0,1,1,Cash,Yes,1
+MFN1386,Madurai City,Urban,Basic,499,7,26.4,2,2,0,Cash,Yes,1
+MFN1387,Madurai City,Urban,Plus,599,51,83.3,3,2,0,Cash,Yes,1
+MFN1388,Avaniyapuram,Urban,Plus,699,7,68.8,0,1,0,AutoPay,No,0
+MFN1389,Avaniyapuram,Urban,Plus,699,15,69.0,1,2,0,Cash,Yes,1
+MFN1390,Avaniyapuram,Urban,Basic,499,28,37.3,2,0,1,AutoPay,No,0
+MFN1391,Usilampatti,Rural,Pro,999,27,178.2,1,1,1,AutoPay,No,0
+MFN1392,Avaniyapuram,Urban,Basic,399,38,30.3,1,1,0,Cash,No,0
+MFN1393,Avaniyapuram,Urban,Pro,999,7,164.2,1,0,1,AutoPay,Yes,1
+MFN1394,Melur,Rural,Basic,499,56,20.1,3,2,3,Cash,No,0
+MFN1395,Peraiyur,Rural,Pro,999,1,,3,1,0,UPI,Yes,1
+MFN1396,Vadipatti,Rural,Pro,999,27,120.6,3,4,1,Cash,Yes,1
+MFN1397,Usilampatti,Rural,Basic,499,23,22.2,1,2,0,UPI,No,0
+MFN1398,Madurai City,Urban,Pro,999,37,172.8,1,4,1,AutoPay,No,0
+MFN1399,Melur,Rural,Plus,699,46,62.9,0,0,2,UPI,Yes,1
+MFN1400,Vadipatti,Rural,Plus,699,11,90.3,5,3,2,UPI,No,0
+MFN1401,Peraiyur,Rural,Pro,999,58,188.6,1,1,1,UPI,No,0
+MFN1402,Thiruparankundram,Urban,Pro,999,41,162.7,3,2,0,Cash,Yes,1
+MFN1403,Usilampatti,Rural,Plus,699,27,52.7,3,2,1,Cash,No,0
+MFN1404,Melur,Rural,Plus,699,15,77.5,3,2,0,Cash,No,0
+MFN1405,Avaniyapuram,Urban,Basic,499,36,36.5,0,1,0,UPI,No,0
+MFN1406,Avaniyapuram,Urban,Pro,999,59,177.1,2,4,3,UPI,No,0
+MFN1407,Avaniyapuram,Urban,Plus,699,57,65.7,0,3,0,Cash,No,0
+MFN1408,Peraiyur,Rural,Basic,499,36,28.9,1,1,0,UPI,No,0
+MFN1409,Madurai City,Urban,Pro,999,8,167.5,2,0,1,AutoPay,No,0
+MFN1410,Avaniyapuram,Urban,Plus,699,43,82.8,0,0,0,UPI,No,0
+MFN1411,Vadipatti,Rural,Plus,599,54,56.7,2,3,0,AutoPay,No,0
+MFN1412,Vadipatti,Rural,Plus,699,38,,2,1,2,Cash,Yes,1
+MFN1413,Madurai City,Urban,Plus,699,37,74.0,0,2,0,AutoPay,No,0
+MFN1414,Madurai City,Urban,Plus,699,38,76.6,1,1,0,Cash,No,0
+MFN1415,Madurai City,Urban,Plus,599,34,85.1,1,1,0,UPI,No,0
+MFN1416,Usilampatti,Rural,Plus,699,48,66.5,1,0,1,Cash,No,0
+MFN1417,Thiruparankundram,Urban,Plus,599,18,87.5,0,1,0,UPI,No,0
+MFN1418,Avaniyapuram,Urban,Pro,999,20,188.7,0,2,1,AutoPay,No,0
+MFN1419,Madurai City,Urban,Basic,499,5,34.2,1,1,1,Cash,No,0
+MFN1420,Avaniyapuram,Urban,Basic,499,53,27.8,1,2,0,Cash,No,0
+MFN1421,Avaniyapuram,Urban,Plus,699,54,95.3,0,1,1,AutoPay,No,0
+MFN1422,Vadipatti,Rural,Basic,499,40,25.1,2,3,1,UPI,Yes,1
+MFN1423,Madurai City,Urban,Basic,499,29,31.4,2,1,0,Cash,No,0
+MFN1424,Avaniyapuram,Urban,Pro,999,42,136.5,2,1,0,UPI,No,0
+MFN1425,Melur,Rural,Basic,499,13,22.4,2,2,1,UPI,Yes,1
+MFN1426,Usilampatti,Rural,Basic,399,44,29.7,1,1,0,UPI,No,0
+MFN1427,Madurai City,Urban,Pro,999,2,,2,2,0,Cash,Yes,1
+MFN1428,Madurai City,Urban,Plus,699,28,91.8,0,1,1,AutoPay,No,0
+MFN1429,Thiruparankundram,Urban,Plus,699,34,62.4,2,1,1,UPI,No,0
+MFN1430,Melur,Rural,Basic,499,15,32.8,3,3,0,UPI,No,0
+MFN1431,Madurai City,Urban,Pro,999,59,144.4,1,0,1,UPI,No,0
+MFN1432,Thiruparankundram,Urban,Plus,699,14,78.6,2,5,0,Cash,No,0
+MFN1433,Avaniyapuram,Urban,Pro,999,37,134.9,0,2,2,UPI,No,0
+MFN1434,Madurai City,Urban,Plus,699,28,88.2,0,1,2,AutoPay,No,0
+MFN1435,Avaniyapuram,Urban,Plus,599,27,91.0,0,0,1,Cash,No,0
+MFN1436,Vadipatti,Rural,Pro,999,54,187.4,3,1,1,UPI,No,0
+MFN1437,Usilampatti,Rural,Pro,999,6,174.0,4,4,0,UPI,Yes,1
+MFN1438,Vadipatti,Rural,Basic,499,26,24.4,1,1,0,UPI,Yes,1
+MFN1439,Thiruparankundram,Urban,Plus,699,2,70.5,1,3,1,UPI,No,0
+MFN1440,Madurai City,Urban,Plus,699,3,74.0,0,0,1,UPI,Yes,1
+MFN1441,Peraiyur,Rural,Basic,499,3,36.7,1,1,0,AutoPay,No,0
+MFN1442,Thiruparankundram,Urban,Basic,499,20,30.7,0,3,0,UPI,No,0
+MFN1443,Vadipatti,Rural,Basic,499,3,25.8,2,2,3,AutoPay,No,0
+MFN1444,Madurai City,Urban,Basic,499,25,36.1,0,0,0,Cash,No,0
+MFN1445,Avaniyapuram,Urban,Plus,699,37,97.6,2,3,2,Cash,Yes,1
+MFN1446,Peraiyur,Rural,Plus,699,38,66.7,2,3,3,Cash,Yes,1
+MFN1447,Thiruparankundram,Urban,Pro,999,51,190.8,1,1,1,UPI,No,0
+MFN1448,Melur,Rural,Pro,999,17,143.8,1,2,2,Cash,No,1
+MFN1449,Madurai City,Urban,Plus,699,34,78.1,0,2,1,AutoPay,No,0
+MFN1450,Thiruparankundram,Urban,Basic,499,45,34.9,0,0,0,Cash,No,0
+MFN1451,Thiruparankundram,Urban,Pro,999,19,179.9,0,0,1,Cash,No,0
+MFN1452,Melur,Rural,Plus,599,12,85.8,1,0,0,UPI,No,0
+MFN1453,Avaniyapuram,Urban,Basic,499,28,38.2,1,2,1,AutoPay,No,0
+MFN1454,Madurai City,Urban,Pro,999,44,178.5,1,1,1,AutoPay,No,0
+MFN1455,Melur,Rural,Pro,999,30,150.7,2,0,1,UPI,No,0
+MFN1456,Vadipatti,Rural,Plus,699,2,50.3,1,2,2,Cash,Yes,1
+MFN1458,Madurai City,Urban,Basic,499,51,27.3,2,4,1,UPI,Yes,1
+MFN1459,Avaniyapuram,Urban,Pro,999,56,122.6,1,2,1,UPI,No,0
+MFN1460,Melur,Rural,Pro,999,60,167.8,4,2,0,Cash,Yes,1
+MFN1461,Avaniyapuram,Urban,Plus,699,19,63.1,0,0,1,AutoPay,Yes,1
+MFN1462,Avaniyapuram,Urban,Basic,499,6,27.5,0,1,0,UPI,No,0
+MFN1463,Peraiyur,Rural,Basic,499,24,27.1,4,3,1,AutoPay,No,0
+MFN1464,Peraiyur,Rural,Plus,699,24,79.0,1,0,1,AutoPay,No,0
+MFN1465,Usilampatti,Rural,Basic,499,11,22.2,0,0,1,UPI,No,0
+MFN1466,Madurai City,Urban,Basic,499,13,38.7,0,0,1,UPI,No,0
+MFN1467,Avaniyapuram,Urban,Pro,899,42,132.7,0,0,2,AutoPay,No,0
+MFN1468,Vadipatti,Rural,Pro,999,9,134.6,1,0,0,Cash,No,0
+MFN1469,Melur,Rural,Pro,999,17,,1,1,1,UPI,No,0
+MFN1470,Melur,Rural,Plus,699,37,91.9,1,0,1,UPI,No,0
+MFN1471,Thiruparankundram,Urban,Basic,499,47,29.4,0,1,1,Cash,No,0
+MFN1472,Peraiyur,Rural,Basic,499,57,25.3,2,0,1,Cash,No,0
+MFN1473,Thiruparankundram,Urban,Plus,699,49,64.8,0,0,2,UPI,No,0
+MFN1474,Thiruparankundram,Urban,Basic,499,26,28.4,0,1,3,Cash,Yes,1
+MFN1475,Peraiyur,Rural,Pro,999,29,128.6,2,0,1,UPI,No,0
+MFN1476,Melur,Rural,Pro,999,3,105.9,2,3,1,AutoPay,No,0
+MFN1477,Avaniyapuram,Urban,Plus,599,51,93.4,1,0,2,AutoPay,No,0
+MFN1478,Peraiyur,Rural,Basic,499,49,31.0,3,2,1,Cash,No,0
+MFN1479,Madurai City,Urban,Basic,499,14,36.9,0,5,3,AutoPay,Yes,1
+MFN1480,Thiruparankundram,Urban,Plus,699,1,71.2,0,1,1,UPI,Yes,1
+MFN1481,Thiruparankundram,Urban,Plus,699,49,72.0,2,1,1,UPI,No,0
+MFN1482,Thiruparankundram,Urban,Plus,699,14,90.0,0,1,1,UPI,No,0
+MFN1483,Avaniyapuram,Urban,Pro,999,39,123.6,1,2,1,Cash,Yes,1
+MFN1484,Madurai City,Urban,Plus,699,33,,1,0,1,UPI,No,0
+MFN1485,Usilampatti,Rural,Pro,999,57,154.0,5,1,0,Cash,No,0
+MFN1486,Vadipatti,Rural,Basic,499,14,34.0,1,2,1,UPI,No,0
+MFN1487,Madurai City,Urban,Basic,499,12,31.6,2,2,0,UPI,No,1
+MFN1488,Peraiyur,Rural,Plus,699,23,70.5,3,0,0,UPI,No,0
+MFN1489,Avaniyapuram,Urban,Basic,499,29,29.5,0,0,1,UPI,No,0
+MFN1490,Thiruparankundram,Urban,Plus,699,8,67.6,2,1,0,Cash,No,0
+MFN1491,Thiruparankundram,Urban,Basic,499,43,25.3,0,2,2,AutoPay,Yes,1
+MFN1492,Vadipatti,Rural,Plus,699,26,59.0,0,1,0,UPI,Yes,1
+MFN1493,Peraiyur,Rural,Plus,699,10,46.6,4,3,3,UPI,Yes,1
+MFN1494,Peraiyur,Rural,Pro,999,7,108.4,1,0,0,UPI,Yes,1
+MFN1495,Peraiyur,Rural,Plus,699,18,72.1,1,0,2,AutoPay,Yes,1
+MFN1496,Avaniyapuram,Urban,Pro,999,26,141.5,1,1,0,Cash,No,0
+MFN1497,Thiruparankundram,Urban,Plus,699,2,95.2,1,2,0,UPI,No,0
+MFN1498,Avaniyapuram,Urban,Pro,999,11,141.5,1,1,1,AutoPay,No,0
+MFN1499,Madurai City,Urban,Plus,699,34,62.0,0,1,1,UPI,No,0
+MFN1500,Thiruparankundram,Urban,Pro,999,59,148.7,0,1,0,UPI,No,0
+MFN1501,Usilampatti,Rural,Plus,699,4,73.8,5,3,0,Cash,Yes,1
+MFN1502,Usilampatti,Rural,Plus,699,11,74.4,2,1,0,AutoPay,No,0
+MFN1503,Peraiyur,Rural,Plus,699,51,86.7,2,2,2,AutoPay,No,0
+MFN1504,Thiruparankundram,Urban,Pro,999,57,,0,3,0,Cash,Yes,1
+MFN1505,Peraiyur,Rural,Plus,699,6,48.2,1,0,0,Cash,Yes,1
+MFN1506,Madurai City,Urban,Plus,699,34,68.1,0,2,0,Cash,No,0
+MFN1507,Madurai City,Urban,Basic,499,45,39.1,2,2,0,Cash,No,0
+MFN1508,Thiruparankundram,Urban,Plus,699,6,88.0,1,4,1,Cash,Yes,1
+MFN1509,Vadipatti,Rural,Pro,999,41,114.5,2,2,1,UPI,No,0
+MFN1510,Thiruparankundram,Urban,Plus,699,50,68.4,2,5,1,UPI,No,1
+MFN1511,Usilampatti,Rural,Plus,699,16,86.2,3,2,0,UPI,No,0
+MFN1512,Avaniyapuram,Urban,Basic,499,57,25.8,0,0,2,UPI,No,0
+MFN1513,Vadipatti,Rural,Pro,999,15,99.7,1,0,0,Cash,Yes,1
+MFN1514,Avaniyapuram,Urban,Plus,699,1,96.8,0,3,1,UPI,No,0
+MFN1515,Avaniyapuram,Urban,Plus,699,30,91.3,0,1,1,AutoPay,No,0
+MFN1516,Madurai City,Urban,Pro,999,8,155.5,2,2,0,AutoPay,No,0
+MFN1517,Melur,Rural,Basic,499,20,37.4,1,0,2,UPI,Yes,1
+MFN1518,Melur,Rural,Basic,499,17,27.1,3,1,1,UPI,No,0
+MFN1519,Peraiyur,Rural,Plus,699,46,95.5,1,1,0,Cash,No,0
+MFN1520,Vadipatti,Rural,Pro,999,53,156.7,3,1,0,UPI,No,0
+MFN1521,Avaniyapuram,Urban,Plus,699,58,68.2,2,4,0,Cash,Yes,1
+MFN1522,Melur,Rural,Basic,499,21,18.9,1,3,2,Cash,Yes,1
+MFN1523,Peraiyur,Rural,Basic,499,40,32.9,2,2,1,UPI,No,0
+MFN1524,Thiruparankundram,Urban,Plus,699,32,90.2,2,1,0,Cash,No,0
+MFN1525,Madurai City,Urban,Plus,699,21,65.9,0,0,3,UPI,No,0
+MFN1526,Madurai City,Urban,Pro,999,37,167.9,0,1,0,UPI,No,0
+MFN1527,Avaniyapuram,Urban,Pro,999,36,176.0,1,3,0,UPI,No,0
+MFN1528,Peraiyur,Rural,Pro,999,12,131.6,2,1,0,Cash,Yes,1
+MFN1529,Thiruparankundram,Urban,Pro,999,17,133.0,1,1,0,UPI,Yes,1
+MFN1530,Avaniyapuram,Urban,Pro,999,33,125.8,1,1,1,UPI,Yes,1
+MFN1531,Avaniyapuram,Urban,Basic,399,39,26.1,0,0,1,UPI,No,0
+MFN1532,Avaniyapuram,Urban,Basic,499,53,36.5,1,3,0,Cash,No,0
+MFN1533,Madurai City,Urban,Basic,499,18,26.9,0,2,1,AutoPay,Yes,1
+MFN1534,Thiruparankundram,Urban,Basic,499,27,,1,2,1,Cash,No,1
+MFN1535,Avaniyapuram,Urban,Basic,499,50,28.8,1,1,1,AutoPay,No,0
+MFN1536,Thiruparankundram,Urban,Pro,999,40,193.1,1,3,1,AutoPay,No,0
+MFN1537,Thiruparankundram,Urban,Plus,699,56,61.1,0,0,0,Cash,No,0
+MFN1538,Thiruparankundram,Urban,Basic,499,48,25.5,1,1,0,AutoPay,No,0
+MFN1539,Madurai City,Urban,Plus,699,44,68.7,1,1,1,AutoPay,No,0
+MFN1540,Peraiyur,Rural,Basic,499,35,29.9,1,0,0,UPI,No,1
+MFN1541,Peraiyur,Rural,Plus,699,2,68.4,4,0,0,UPI,Yes,1
+MFN1542,Peraiyur,Rural,Plus,699,33,50.5,1,1,1,AutoPay,No,0
+MFN1543,Madurai City,Urban,Plus,699,60,96.0,1,5,2,UPI,No,0
+MFN1544,Melur,Rural,Plus,699,30,87.3,3,1,1,Cash,No,0
+MFN1545,Avaniyapuram,Urban,Pro,999,4,187.4,1,1,0,UPI,No,0
+MFN1546,Avaniyapuram,Urban,Plus,699,49,82.6,0,3,1,UPI,No,0
+MFN1547,Thiruparankundram,Urban,Pro,999,1,181.3,0,2,0,UPI,No,0
+MFN1548,Peraiyur,Rural,Plus,699,13,55.9,2,0,1,Cash,No,0
+MFN1549,Thiruparankundram,Urban,Basic,499,55,36.5,0,1,0,AutoPay,No,0
+MFN1550,Avaniyapuram,Urban,Basic,499,26,29.5,1,4,1,UPI,Yes,1
+MFN1551,Melur,Rural,Plus,699,28,45.7,1,1,2,UPI,Yes,1
+MFN1552,Thiruparankundram,Urban,Basic,499,45,34.7,3,3,0,AutoPay,No,0
+MFN1553,Usilampatti,Rural,Plus,699,47,95.9,5,2,3,AutoPay,No,0
+MFN1554,Peraiyur,Rural,Basic,399,6,29.5,3,1,2,AutoPay,No,0
+MFN1555,Thiruparankundram,Urban,Pro,899,13,138.7,0,1,0,UPI,No,0
+MFN1556,Madurai City,Urban,Basic,499,44,36.0,3,3,1,Cash,Yes,1
+MFN1557,Avaniyapuram,Urban,Pro,999,36,164.6,2,0,1,Cash,No,0
+MFN1558,Usilampatti,Rural,Basic,499,7,21.3,6,2,0,AutoPay,No,0
+MFN1559,Avaniyapuram,Urban,Basic,499,8,34.2,2,0,0,UPI,No,0
+MFN1560,Avaniyapuram,Urban,Pro,999,53,162.1,2,5,0,Cash,Yes,1
+MFN1561,Vadipatti,Rural,Pro,999,53,142.1,1,1,1,Cash,No,0
+MFN1562,Melur,Rural,Basic,499,10,36.1,2,2,0,UPI,No,0
+MFN1563,Thiruparankundram,Urban,Basic,499,37,38.2,0,1,2,UPI,No,0
+MFN1564,Avaniyapuram,Urban,Plus,599,36,75.5,1,1,0,UPI,No,0
+MFN1565,Usilampatti,Rural,Plus,699,51,58.8,2,0,0,Cash,No,0
+MFN1566,Peraiyur,Rural,Pro,999,56,143.0,0,2,0,UPI,Yes,1
+MFN1567,Usilampatti,Rural,Plus,699,55,71.6,3,1,1,AutoPay,No,0
+MFN1568,Usilampatti,Rural,Basic,399,27,32.1,3,1,1,AutoPay,No,0
+MFN1569,Avaniyapuram,Urban,Pro,999,60,136.0,2,2,1,Cash,No,0
+MFN1570,Avaniyapuram,Urban,Plus,699,42,75.4,1,2,0,Cash,Yes,1
+MFN1571,Usilampatti,Rural,Basic,499,14,23.0,0,0,1,AutoPay,Yes,1
+MFN1572,Madurai City,Urban,Basic,499,18,25.1,2,1,1,UPI,No,0
+MFN1573,Usilampatti,Rural,Basic,499,52,,3,2,1,AutoPay,Yes,1
+MFN1574,Avaniyapuram,Urban,Plus,699,8,60.8,1,1,0,UPI,Yes,1
+MFN1575,Peraiyur,Rural,Basic,499,55,24.4,4,2,1,UPI,Yes,1
+MFN1576,Madurai City,Urban,Plus,599,3,71.5,2,4,0,UPI,Yes,1
+MFN1577,Madurai City,Urban,Plus,599,13,81.1,2,2,1,Cash,No,0
+MFN1578,Peraiyur,Rural,Basic,399,20,18.6,2,1,1,UPI,No,0
+MFN1579,Madurai City,Urban,Basic,499,6,39.2,2,5,2,Cash,Yes,1
+MFN1580,Madurai City,Urban,Pro,999,1,123.0,0,0,1,Cash,Yes,1
+MFN1581,Avaniyapuram,Urban,Plus,699,27,96.0,0,0,1,UPI,No,0
+MFN1582,Peraiyur,Rural,Plus,599,40,88.4,3,3,2,UPI,No,0
+MFN1583,Peraiyur,Rural,Plus,699,29,55.3,3,2,1,UPI,No,0
+MFN1584,Melur,Rural,Plus,699,12,45.3,2,0,1,Cash,Yes,1
+MFN1585,Thiruparankundram,Urban,Plus,699,31,74.5,1,2,1,UPI,Yes,1
+MFN1586,Melur,Rural,Pro,999,32,172.4,3,1,0,Cash,No,0
+MFN1587,Peraiyur,Rural,Plus,699,35,55.2,4,1,1,AutoPay,Yes,1
+MFN1588,Peraiyur,Rural,Basic,499,48,35.0,1,0,1,AutoPay,No,0
+MFN1589,Avaniyapuram,Urban,Plus,699,11,86.9,1,2,1,Cash,No,0
+MFN1590,Madurai City,Urban,Basic,499,39,38.7,1,2,0,AutoPay,No,0
+MFN1591,Melur,Rural,Plus,699,20,89.4,1,0,0,UPI,Yes,1
+MFN1592,Melur,Rural,Plus,699,44,77.8,5,1,0,Cash,Yes,1
+MFN1593,Peraiyur,Rural,Pro,999,8,180.7,3,0,2,AutoPay,No,0
+MFN1594,Madurai City,Urban,Plus,699,3,93.7,3,2,0,Cash,No,0
+MFN1595,Madurai City,Urban,Plus,699,55,96.9,0,0,0,Cash,No,0
+MFN1596,Vadipatti,Rural,Plus,599,58,56.9,2,0,2,AutoPay,No,0
+MFN1597,Avaniyapuram,Urban,Plus,699,57,82.8,1,6,1,UPI,Yes,1
+MFN1598,Madurai City,Urban,Plus,699,23,70.1,0,1,0,UPI,No,0
+MFN1599,Usilampatti,Rural,Pro,999,32,130.4,2,4,1,UPI,No,0
+MFN1600,Usilampatti,Rural,Basic,399,59,22.6,2,2,0,UPI,No,0
+MFN1601,Peraiyur,Rural,Pro,999,38,185.9,1,0,1,AutoPay,No,0
+MFN1602,Thiruparankundram,Urban,Plus,699,35,82.1,0,0,2,UPI,No,0
+MFN1603,Peraiyur,Rural,Plus,699,45,65.2,0,1,3,Cash,No,0
+MFN1604,Madurai City,Urban,Basic,499,24,28.2,1,2,0,UPI,No,0
+MFN1605,Usilampatti,Rural,Plus,699,54,55.5,1,2,0,Cash,Yes,1
+MFN1606,Madurai City,Urban,Pro,999,46,153.2,0,0,0,UPI,No,0
+MFN1607,Avaniyapuram,Urban,Pro,999,29,173.9,0,0,1,AutoPay,No,0
+MFN1608,Thiruparankundram,Urban,Basic,499,50,34.8,1,3,1,Cash,No,0
+MFN1609,Madurai City,Urban,Plus,599,18,65.1,0,2,1,Cash,No,0
