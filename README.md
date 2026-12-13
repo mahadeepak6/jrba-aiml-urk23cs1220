@@ -17,3 +17,14 @@ in the initial commit.
 Use Python 3.10-3.13. Install the permitted dependencies with
 `python -m pip install -r requirements.txt`, then run tests with
 `python -m pytest -v`.
+
+## Task 3 — verified support-ticket demos
+
+These user-selected examples are not existing tickets in the source dataset,
+either as exact text or after the required text cleaning.
+
+| Input | Command | Verified output |
+|---|---|---|
+| Tanglish slow-speed complaint | `python tickets.py "net romba slow ah iruku evening time"` | `slow_speed (1.00)` |
+| English duplicate-payment complaint | `python tickets.py "I paid my broadband bill twice by mistake"` | `billing (0.97)` |
+| Tamil-script-only message | `python tickets.py "உதவி"` | `needs_human (0.28) - send to a support agent` |
