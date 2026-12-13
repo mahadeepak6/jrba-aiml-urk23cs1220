@@ -71,3 +71,19 @@ def test_confusion_counts_keeps_false_positive_and_false_negative_order():
     y_pred = [1, 0, 0, 1, 1, 0, 0, 0]
 
     assert ml_utils.confusion_counts(y_true, y_pred) == (3, 1, 2, 2)
+
+
+# AI-assisted regression tests; verified by the student.
+def test_precision_recall_matches_reference_values():
+    y_true = [1, 0, 1, 1, 0, 0, 1, 0]
+    y_pred = [1, 0, 0, 1, 1, 0, 0, 0]
+
+    assert ml_utils.precision_recall(y_true, y_pred) == (0.667, 0.5)
+
+
+def test_precision_recall_returns_zero_when_no_positive_predictions():
+    assert ml_utils.precision_recall([1, 1, 0], [0, 0, 0]) == (0.0, 0.0)
+
+
+def test_precision_recall_returns_zero_when_no_actual_positives():
+    assert ml_utils.precision_recall([0, 0], [1, 0]) == (0.0, 0.0)
