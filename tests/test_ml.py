@@ -40,3 +40,20 @@ def test_encode_labels_normalizes_case_and_whitespace():
 def test_encode_labels_unknown_label_raises_keyerror():
     with pytest.raises(KeyError):
         ml_utils.encode_labels(["maybe"])
+
+
+# AI-assisted regression test; verified by the student.
+def test_split_and_scale_fits_scaler_on_training_rows_only():
+    X = [[float(i), float(i * i)] for i in range(40)]
+    y = [0] * 28 + [1] * 12
+
+    X_train, X_test, y_train, y_test, scaler = ml_utils.split_and_scale(X, y)
+
+    assert len(X_train) == 30
+    assert len(X_test) == 10
+    assert sum(y_test) == 3
+    training_means = [
+        sum(row[column] for row in X_train) / len(X_train)
+        for column in range(2)
+    ]
+    assert training_means == pytest.approx([0.0, 0.0], abs=1e-6)
