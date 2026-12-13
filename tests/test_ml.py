@@ -87,3 +87,16 @@ def test_precision_recall_returns_zero_when_no_positive_predictions():
 
 def test_precision_recall_returns_zero_when_no_actual_positives():
     assert ml_utils.precision_recall([0, 0], [1, 0]) == (0.0, 0.0)
+
+
+# AI-assisted regression tests; verified by the student.
+def test_f1_calculates_harmonic_mean_for_full_precision_values():
+    assert ml_utils.f1(1.0, 0.5) == 0.667
+
+
+def test_f1_calculates_harmonic_mean_for_rounded_values():
+    assert ml_utils.f1(0.667, 0.5) == 0.572
+
+
+def test_f1_returns_zero_when_both_inputs_are_zero():
+    assert ml_utils.f1(0, 0) == 0.0
