@@ -57,3 +57,9 @@ def test_split_and_scale_fits_scaler_on_training_rows_only():
         for column in range(2)
     ]
     assert training_means == pytest.approx([0.0, 0.0], abs=1e-6)
+
+
+# AI-assisted regression test; verified by the student.
+def test_apply_threshold_includes_probability_equal_to_threshold():
+    assert ml_utils.apply_threshold([0.2, 0.5, 0.71]) == [0, 1, 1]
+    assert ml_utils.apply_threshold([0.3, 0.29], 0.3) == [1, 0]
