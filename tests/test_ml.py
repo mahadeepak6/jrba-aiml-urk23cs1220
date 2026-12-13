@@ -31,3 +31,12 @@ def test_baseline_model(customers):
 
 
 # ---- my own tests below ----
+
+# AI-assisted regression tests; verified by the student.
+def test_encode_labels_normalizes_case_and_whitespace():
+    assert ml_utils.encode_labels(["Yes", " no ", "YES", "No"]) == [1, 0, 1, 0]
+
+
+def test_encode_labels_unknown_label_raises_keyerror():
+    with pytest.raises(KeyError):
+        ml_utils.encode_labels(["maybe"])
