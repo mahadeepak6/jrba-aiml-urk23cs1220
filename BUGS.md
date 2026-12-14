@@ -1,0 +1,16 @@
+# Bug Fixes and Debugging Evidence
+
+The failures described below were intentionally exposed by regression tests before the corresponding fixes. They are debugging evidence, not AI mistakes.
+
+| # | Function | What goes wrong | Cause in the code | Fix | How I found it |
+|---:|---|---|---|---|---|
+| 1 | `encode_labels` | A valid label such as `"Yes"` raises `KeyError`. | The lookup received the raw label instead of normalizing case and surrounding whitespace first. | Apply `.strip().lower()` before lookup; continue raising `KeyError` for unknown labels. | The normalization test failed with `KeyError: 'Yes'`. After applying `.strip().lower()`, both regression tests passed, while unknown labels still raised `KeyError`. |
+| 2 | `split_and_scale` | Training data is scaled using information from the test split. | The scaler was fitted on all 40 rows before splitting. | Split first, fit the scaler only on training rows, then transform both splits with that scaler. | The scaling test showed training means of `[-0.031764, -0.024123]` instead of approximately zero. After fitting on training data only, the regression test passed with a 30/10 split and near-zero training means. The full suite then had 28 passes and one separate failure for the still-unfixed threshold bug. |
+| 3 | `apply_threshold` | A probability exactly equal to the threshold is classified as negative. | The comparison used strict `>` instead of including equality. | Use `>=` at the threshold boundary. | The threshold test returned `[0, 0, 1]` for `[0.2, 0.5, 0.71]` instead of `[0, 1, 1]`. Changing `>` to `>=` corrected the boundary condition, and two targeted tests passed. |
+| 4 | `confusion_counts` | False-positive and false-negative totals are assigned to the wrong cases. | The mismatch branches for actual 1/predicted 0 and actual 0/predicted 1 were reversed. | Increment FN for actual 1/predicted 0 and FP for actual 0/predicted 1. | The test returned `(3, 2, 1, 2)` instead of `(3, 1, 2, 2)`, exposing the reversed counters. After the fix, the targeted test passed. |
+| 5 | `precision_recall` | Precision or recall raises `ZeroDivisionError` when its denominator is zero. | Both metrics divided unconditionally, without handling their separate zero-denominator cases. | Guard each denominator independently and return `0.0` for an undefined value. | Two regression tests failed with `ZeroDivisionError`. Adding separate denominator checks resolved the errors, and all three targeted tests passed. |
+| 6 | `f1` | The returned F1 score is too high for the given precision and recall. | The function used the arithmetic mean instead of the harmonic mean. | Use `2 * precision * recall / (precision + recall)`, retaining the zero guard and rounding. | The function returned `0.750` instead of `0.667` and `0.584` instead of `0.572`. Replacing the arithmetic mean with the harmonic mean corrected the calculation, and three targeted tests passed. |
+
+Bug 2 was the hardest for me because data leakage did not produce an obvious runtime error. I needed to understand how StandardScaler works and check the transformed training means to identify the problem.
+
+Final verification: after fixing all six bugs individually, all 37 tests passed locally and on GitHub Actions.
