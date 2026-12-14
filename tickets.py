@@ -12,14 +12,14 @@ from sklearn.pipeline import Pipeline
 CATEGORIES = ["billing", "installation", "no_connection", "slow_speed"]
 
 
-# AI-assisted code; reviewed and verified by student.
+# AI-assisted (GitHub Copilot), checked by me - AI_Log Entry 5.
 def clean_text(text):
     """Normalize text using only the assessment's specified character rules."""
     text = re.sub(r"[^a-z0-9 ]", " ", text.lower())
     return re.sub(r" +", " ", text).strip()
 
 
-# AI-assisted code; reviewed and verified by student.
+# AI-assisted (GitHub Copilot), checked by me - AI_Log Entry 5.
 def build_text_model():
     """Create the required TF-IDF and Multinomial Naive Bayes pipeline."""
     return Pipeline(
@@ -36,7 +36,7 @@ def build_text_model():
     )
 
 
-# AI-assisted code; reviewed and verified by student.
+# AI-assisted (GitHub Copilot), checked by me - AI_Log Entry 5.
 def train_and_evaluate(df):
     """Train on a stratified split and return model, metrics, and test rows."""
     X_train, X_test, y_train, y_test = train_test_split(
@@ -58,7 +58,7 @@ def train_and_evaluate(df):
     return model, metrics, X_test, y_test
 
 
-# AI-assisted code; reviewed and verified by student.
+# AI-assisted (GitHub Copilot), checked by me - AI_Log Entry 5.
 def top_words(model, category, n=5):
     """Return category terms ranked by learned Naive Bayes log probability."""
     nb = model.named_steps["nb"]
@@ -72,7 +72,7 @@ def top_words(model, category, n=5):
     return [word for word, _ in ranked[:n]]
 
 
-# AI-assisted code; reviewed and verified by student.
+# AI-assisted (GitHub Copilot), checked by me - AI_Log Entry 5.
 def predict_ticket(model, text, min_confidence=0.5):
     """Predict a category, escalating low-confidence tickets to a human."""
     probabilities = model.predict_proba([text])[0]
@@ -84,7 +84,7 @@ def predict_ticket(model, text, min_confidence=0.5):
     return category, round(confidence, 2)
 
 
-# AI-assisted code; reviewed and verified by student.
+# AI-assisted (GitHub Copilot), checked by me - AI_Log Entry 5.
 def main(argv=None):
     """Train on all supplied tickets and classify one complaint."""
     arguments = sys.argv[1:] if argv is None else list(argv)

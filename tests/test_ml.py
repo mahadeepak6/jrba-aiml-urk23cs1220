@@ -32,7 +32,7 @@ def test_baseline_model(customers):
 
 # ---- my own tests below ----
 
-# AI-assisted regression tests; verified by the student.
+# AI-assisted (GitHub Copilot), checked by me - AI_Log Entry 6.
 def test_encode_labels_normalizes_case_and_whitespace():
     assert ml_utils.encode_labels(["Yes", " no ", "YES", "No"]) == [1, 0, 1, 0]
 
@@ -42,7 +42,7 @@ def test_encode_labels_unknown_label_raises_keyerror():
         ml_utils.encode_labels(["maybe"])
 
 
-# AI-assisted regression test; verified by the student.
+# AI-assisted (GitHub Copilot), checked by me - AI_Log Entry 7.
 def test_split_and_scale_fits_scaler_on_training_rows_only():
     X = [[float(i), float(i * i)] for i in range(40)]
     y = [0] * 28 + [1] * 12
@@ -59,13 +59,13 @@ def test_split_and_scale_fits_scaler_on_training_rows_only():
     assert training_means == pytest.approx([0.0, 0.0], abs=1e-6)
 
 
-# AI-assisted regression test; verified by the student.
+# AI-assisted (GitHub Copilot), checked by me - AI_Log Entry 8.
 def test_apply_threshold_includes_probability_equal_to_threshold():
     assert ml_utils.apply_threshold([0.2, 0.5, 0.71]) == [0, 1, 1]
     assert ml_utils.apply_threshold([0.3, 0.29], 0.3) == [1, 0]
 
 
-# AI-assisted regression test; verified by the student.
+# AI-assisted (GitHub Copilot), checked by me - AI_Log Entry 9.
 def test_confusion_counts_keeps_false_positive_and_false_negative_order():
     y_true = [1, 0, 1, 1, 0, 0, 1, 0]
     y_pred = [1, 0, 0, 1, 1, 0, 0, 0]
@@ -73,7 +73,7 @@ def test_confusion_counts_keeps_false_positive_and_false_negative_order():
     assert ml_utils.confusion_counts(y_true, y_pred) == (3, 1, 2, 2)
 
 
-# AI-assisted regression tests; verified by the student.
+# AI-assisted (GitHub Copilot), checked by me - AI_Log Entry 10.
 def test_precision_recall_matches_reference_values():
     y_true = [1, 0, 1, 1, 0, 0, 1, 0]
     y_pred = [1, 0, 0, 1, 1, 0, 0, 0]
@@ -89,7 +89,7 @@ def test_precision_recall_returns_zero_when_no_actual_positives():
     assert ml_utils.precision_recall([0, 0], [1, 0]) == (0.0, 0.0)
 
 
-# AI-assisted regression tests; verified by the student.
+# AI-assisted (GitHub Copilot), checked by me - AI_Log Entry 11.
 def test_f1_calculates_harmonic_mean_for_full_precision_values():
     assert ml_utils.f1(1.0, 0.5) == 0.667
 

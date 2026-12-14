@@ -12,7 +12,7 @@ import prep
 import train
 
 
-# AI-assisted tests; reviewed and verified by student.
+# AI-assisted (GitHub Copilot), checked by me - AI_Log Entry 4.
 class _FixedPredictions:
     def __init__(self, predictions):
         self.predictions = predictions

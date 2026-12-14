@@ -24,7 +24,7 @@ _COLUMNS = [
 ]
 
 
-# AI-assisted tests; reviewed and verified by student.
+# AI-assisted (GitHub Copilot), checked by me - AI_Log Entry 2.
 def _row(
     customer_id,
     *,

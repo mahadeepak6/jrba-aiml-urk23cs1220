@@ -5,13 +5,13 @@ import matplotlib.pyplot as plt
 import pandas as pd
 
 
-# AI-assisted code; reviewed and verified by student.
+# AI-assisted (GitHub Copilot), checked by me - AI_Log Entry 1.
 def load_raw(path):
     """Read CSV values as text and preserve empty fields as empty strings."""
     return pd.read_csv(path, dtype=str, keep_default_na=False)
 
 
-# AI-assisted code; reviewed and verified by student.
+# AI-assisted (GitHub Copilot), checked by me - AI_Log Entry 1.
 def clean_customers(raw):
     """Apply the eight required cleaning rules without changing raw."""
     cleaned = raw.copy(deep=True)
@@ -56,7 +56,7 @@ def clean_customers(raw):
     return cleaned.loc[:, raw.columns].reset_index(drop=True)
 
 
-# AI-assisted code; reviewed and verified by student.
+# AI-assisted (GitHub Copilot), checked by me - AI_Log Entry 1.
 def churn_rate_by(df, column):
     """Return one-decimal churn percentages sorted by group value."""
     return (
@@ -68,7 +68,7 @@ def churn_rate_by(df, column):
     )
 
 
-# AI-assisted code; reviewed and verified by student.
+# AI-assisted (GitHub Copilot), checked by me - AI_Log Entry 1.
 def main(argv=None):
     """Clean customer data, save required charts, and print summary metrics."""
     import argparse

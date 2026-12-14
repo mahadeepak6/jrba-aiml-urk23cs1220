@@ -14,7 +14,7 @@ _PROJECT_ROOT = Path(__file__).resolve().parents[1]
 _TICKET_DATA = _PROJECT_ROOT / "data" / "tickets.csv"
 
 
-# AI-assisted tests; reviewed and verified by student.
+# AI-assisted (GitHub Copilot), checked by me - AI_Log Entry 5.
 class _ProbabilityModel:
     def __init__(self, classes, probabilities):
         self.classes_ = classes

@@ -40,7 +40,7 @@ FEATURES = NUMERIC + CATEGORICAL
 TARGET = "churned"
 
 
-# AI-assisted code; reviewed and verified by student.
+# AI-assisted (GitHub Copilot), checked by me - AI_Log Entry 4.
 def split_data(df, features=FEATURES):
     """Split features and target once, preserving indexes for later analysis."""
     return train_test_split(
@@ -52,7 +52,7 @@ def split_data(df, features=FEATURES):
     )
 
 
-# AI-assisted code; reviewed and verified by student.
+# AI-assisted (GitHub Copilot), checked by me - AI_Log Entry 4.
 def build_pipeline(model, numeric=NUMERIC, categorical=CATEGORICAL):
     """Build training-fitted preprocessing followed by the supplied estimator."""
     numeric_pipeline = Pipeline(
@@ -74,7 +74,7 @@ def build_pipeline(model, numeric=NUMERIC, categorical=CATEGORICAL):
     return Pipeline([("preprocessor", preprocessing), ("model", model)])
 
 
-# AI-assisted code; reviewed and verified by student.
+# AI-assisted (GitHub Copilot), checked by me - AI_Log Entry 4.
 def evaluate(pipe, X_test, y_test):
     """Evaluate positive-class predictions and return standard metrics."""
     predictions = pipe.predict(X_test)
@@ -92,7 +92,7 @@ def evaluate(pipe, X_test, y_test):
     }
 
 
-# AI-assisted code; reviewed and verified by student.
+# AI-assisted (GitHub Copilot), checked by me - AI_Log Entry 4.
 def group_report(y_true, y_pred, groups):
     """Summarize churn and recall by group, pairing input values by row order."""
     actual = list(y_true)
@@ -126,7 +126,7 @@ def group_report(y_true, y_pred, groups):
     ]
 
 
-# AI-assisted code; reviewed and verified by student.
+# AI-assisted (GitHub Copilot), checked by me - AI_Log Entry 4.
 def main(argv=None):
     """Train and compare permitted churn models and save their metrics."""
     parser = argparse.ArgumentParser()
